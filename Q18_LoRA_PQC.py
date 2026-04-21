@@ -70,7 +70,7 @@ except ImportError:
 # =========================
 # Konfiguracija
 # =========================
-CSV_PATH = Path("/Users/4c/Desktop/GHQ/data/loto7hh_4600_k31.csv")
+CSV_PATH = Path("/data/loto7hh_4600_k31.csv")
 N_NUMBERS = 7
 N_MAX = 39
 
@@ -260,7 +260,7 @@ if __name__ == "__main__":
 Q18 LoRA (PQC adapter na prvih r qubit-a): CSV: /data/loto7hh_4600_k31.csv
 redova: 4600 | seed: 39
 BEST hparam: nq= 5 | r (rank): 2 | K (preference): 200 | L_a (adapter slojeva): 1 | cos(bias, freq_csv): 0.893005
-predikcija NEXT: (5, 7, 19, 21, 25, 27, 31)
+predikcija NEXT: (5, 7, x, y, z, 27, 31)
 """
 
 
